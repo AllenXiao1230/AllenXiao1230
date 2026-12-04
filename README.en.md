@@ -7,7 +7,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="./cards/en/calendar-mobile.svg">
-  <img src="./cards/en/calendar.svg" width="100%" alt="256 contributions from 2025-12-04 to 2026-12-03.">
+  <img src="./cards/en/calendar.svg" width="100%" alt="256 contributions from 2025-12-05 to 2026-12-04.">
 </picture>
 
 <picture>
@@ -78,4 +78,4 @@
 </picture>
 </a>
 
-<sub>Contribution snapshot: 2026-12-03 · Public GitHub calendar · Refreshed daily with GitHub Actions.</sub>
+<sub>Contribution snapshot: 2026-12-04 · Public GitHub calendar · Refreshed daily with GitHub Actions.</sub>
