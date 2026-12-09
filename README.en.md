@@ -7,12 +7,12 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="./cards/en/calendar-mobile.svg">
-  <img src="./cards/en/calendar.svg" width="100%" alt="258 contributions from 2025-12-09 to 2026-12-08.">
+  <img src="./cards/en/calendar.svg" width="100%" alt="272 contributions from 2025-12-10 to 2026-12-09.">
 </picture>
 
 <picture>
   <source media="(max-width: 600px)" srcset="./cards/en/activity-mobile.svg">
-  <img src="./cards/en/activity.svg" width="100%" alt="43 active days. Longest streak: 7 days. Current streak: 1 days.">
+  <img src="./cards/en/activity.svg" width="100%" alt="44 active days. Longest streak: 7 days. Current streak: 2 days.">
 </picture>
 
 <p align="center">
@@ -78,4 +78,4 @@
 </picture>
 </a>
 
-<sub>Contribution snapshot: 2026-12-08 · Public GitHub calendar · Refreshed daily with GitHub Actions.</sub>
+<sub>Contribution snapshot: 2026-12-09 · Public GitHub calendar · Refreshed daily with GitHub Actions.</sub>
