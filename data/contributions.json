@@ -1,15 +1,10 @@
 {
   "username": "AllenXiao1230",
   "source": "https://github.com/users/AllenXiao1230/contributions",
-  "fetched_at": "2026-12-12T12:22:48+00:00",
-  "from": "2025-12-13",
-  "to": "2026-12-12",
+  "fetched_at": "2026-12-13T10:05:57+00:00",
+  "from": "2025-12-14",
+  "to": "2026-12-13",
   "days": [
-    {
-      "date": "2025-12-13",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-12-14",
       "level": 0,
@@ -1827,6 +1822,11 @@
     },
     {
       "date": "2026-12-12",
+      "level": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-12-13",
       "level": 0,
       "count": 0
     }
