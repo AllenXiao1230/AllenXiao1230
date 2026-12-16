@@ -7,12 +7,12 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="./cards/zh-TW/calendar-mobile.svg">
-  <img src="./cards/zh-TW/calendar.svg" width="100%" alt="2025-12-16 至 2026-12-15，共 294 次 GitHub 貢獻。">
+  <img src="./cards/zh-TW/calendar.svg" width="100%" alt="2025-12-17 至 2026-12-16，共 306 次 GitHub 貢獻。">
 </picture>
 
 <picture>
   <source media="(max-width: 600px)" srcset="./cards/zh-TW/activity-mobile.svg">
-  <img src="./cards/zh-TW/activity.svg" width="100%" alt="48 個活躍日；最長連續 7 天；目前連續 2 天。">
+  <img src="./cards/zh-TW/activity.svg" width="100%" alt="49 個活躍日；最長連續 7 天；目前連續 3 天。">
 </picture>
 
 <p align="center">
@@ -78,4 +78,4 @@
 </picture>
 </a>
 
-<sub>貢獻資料日期：2026-12-15 · GitHub 公開貢獻紀錄 · 由 GitHub Actions 每日更新。</sub>
+<sub>貢獻資料日期：2026-12-16 · GitHub 公開貢獻紀錄 · 由 GitHub Actions 每日更新。</sub>
